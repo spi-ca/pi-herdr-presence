@@ -5,7 +5,7 @@
     "": {
       "name": "pi-herdr-presence",
       "dependencies": {
-        "@pi/presence": "github:spi-ca/pi-presence#v2-20261013-1",
+        "@pi/presence": "github:spi-ca/pi-presence#v2-20261223-1",
       },
       "devDependencies": {
         "@biomejs/biome": "2.3.14",
@@ -100,7 +100,7 @@
 
     "@isaacs/nonrecursive-glob-match": ["@isaacs/nonrecursive-glob-match@1.0.3", "", {}, "sha512-SI7kyKHq4XXDRozw+r9GlRZkia1ZkFrpLW98r2IC2Bpr8YkFGE3fvjzmxCG0x78A++69HmDNrDvSMYBZmHGpKA=="],
 
-    "@pi/presence": ["@pi/presence@github:spi-ca/pi-presence#6973b0b", {}, "spi-ca-pi-presence-6973b0b", "sha512-kw1Mf/f+9+UisTG3ExkrcxMADBTDzw5yzNXGAqGJJOqyQZ3NkR2+9Vv5FQn36h9wpSm0qCnjHTCa31w/e7jS9g=="],
+    "@pi/presence": ["@pi/presence@github:spi-ca/pi-presence#37bf62e", {}, "spi-ca-pi-presence-37bf62e", "sha512-ErYzyY1APopJfQg3ffLfSe1GJr0DLE/+82xlMys6OhPTGqe7GyDyLOimqkxHgmOSOy47nmBvBDCq4rcTWt0dEQ=="],
 
     "@protobufjs/aspromise": ["@protobufjs/aspromise@1.1.2", "", {}, "sha512-j+gKExEuLmKwvz3OgROXtrJ2UG2x8Ch2YZUxahh+s1F2HZ+wAceUNLkvy6zKCPVRkU++ZWQrdxsUeQXmcg4uoQ=="],
 
