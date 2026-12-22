@@ -1,6 +1,6 @@
 {
   "name": "pi-herdr-presence",
-  "version": "2026.1212.1",
+  "version": "2026.1223.1",
   "main": "index.ts",
   "devDependencies": {
     "@biomejs/biome": "2.3.14",
@@ -49,6 +49,6 @@
   },
   "type": "module",
   "dependencies": {
-    "@pi/presence": "github:spi-ca/pi-presence#v2-20261013-1"
+    "@pi/presence": "github:spi-ca/pi-presence#v2-20261223-1"
   }
 }
