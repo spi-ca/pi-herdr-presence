@@ -106,7 +106,7 @@ Push and pull-request CI runs `bun run ci`, `bun pm pack --dry-run`, and a provi
 | Lane | Bun | Pi development graph | Install |
 | --- | --- | --- | --- |
 | locked baseline | latest stable (>=1.4.2) | `pi-coding-agent` exact 1.5.1 lockfile graph | `bun install --frozen-lockfile` |
-| Pi 1.11 compatibility | latest stable (>=1.4.2) | complete exact 1.11.0 runtime graph in an ephemeral install | `bun install --no-save` |
+| Pi 1.12 compatibility | latest stable (>=1.4.2) | complete exact 1.12.0 runtime graph in an ephemeral install | `bun install --no-save` |
 | older compatibility | latest stable (>=1.4.2) | complete exact 0.85.1 runtime graph in an ephemeral install | `bun install --no-save` |
 
 Each lane's repository-install graph verifier recursively inspects hoisted links and Bun `.bun` nested symlinks against its exact stack mapping. The two compatibility lanes temporarily pin the whole expected Pi graph so the wildcard peer cannot select a different version, then restore the manifest and confirm that it and the lockfile are unchanged. Separately, the tarball smoke deliberately injects the complete selected exact Pi graph and declared non-Pi peers into its isolated consumer as a deterministic compatibility harness against wildcard or transitive drift; it is not a minimal-peer-install proof.
